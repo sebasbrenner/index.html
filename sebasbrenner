@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sebastián David Brenner Guerra</title>
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #000000;
+            --accent-color: #000000;
+        }
+        body {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            max-width: 700px;
+            margin: 60px auto;
+            padding: 20px;
+            line-height: 1.5;
+        }
+        h1 { 
+            font-size: 2.8rem; 
+            font-weight: 900; 
+            text-transform: uppercase; 
+            letter-spacing: -1px;
+            margin-bottom: 40px;
+            line-height: 1;
+        }
+        ul { list-style: none; padding: 0; }
+        li { margin-bottom: 12px; font-size: 1.3rem; }
+        
+        /* Estilo de enlaces tipo Casey Neistat */
+        a { 
+            color: var(--text-color); 
+            text-decoration: none; 
+            border-bottom: 3px solid var(--accent-color); 
+            font-weight: bold;
+            transition: all 0.2s;
+        }
+        a:hover { 
+            background-color: var(--accent-color); 
+            color: #fff; 
+        }
+
+        .section { 
+            margin-top: 60px; 
+            display: none; 
+            border-top: 2px solid #eee;
+            padding-top: 30px;
+        }
+        .section:target { display: block; }
+        
+        .back-link { 
+            font-size: 0.8rem; 
+            margin-top: 30px; 
+            display: inline-block; 
+            text-transform: uppercase; 
+            border-bottom: 1px solid #ccc;
+        }
+        .back-link:hover { background: none; color: #666; border-color: #666; }
+        
+        p { margin-bottom: 20px; font-size: 1.1rem; }
+        strong { font-weight: 800; }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            body { margin: 20px auto; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>SEBASTIÁN DAVID BRENNER GUERRA</h1>
+
+    <ul>
+        <li><a href="https://www.youtube.com/@sebastianbrenner" target="_blank">YOUTUBE</a></li>
+        <li><a href="https://x.com/sebasbrenner" target="_blank">X (TWITTER)</a></li>
+        <li><a href="https://www.instagram.com/sebasbrenner/" target="_blank">INSTAGRAM</a></li>
+        <li><a href="https://www.linkedin.com/in/sebasbrenner/" target="_blank">LINKEDIN</a></li>
+        <li><a href="#" onclick="alert('¡ala madre, no jodas! Jaja'); return false;">ONLYFANS</a></li>
+        <li><a href="#contacto">CONTACTO</a></li>
+    </ul>
+
+    <div id="contacto" class="section">
+        <p>¿Estás intentando contactarme por una <strong>consulta de negocios</strong> o por <strong>algo más</strong>?</p>
+        <ul>
+            <li><a href="#negocios">CONSULTA DE NEGOCIOS</a></li>
+            <li><a href="#algo-mas">ALGO MÁS</a></li>
+        </ul>
+        <a href="#" class="back-link">← Volver al inicio</a>
+    </div>
+
+    <div id="negocios" class="section">
+        <p>Si tu consulta de negocios es para pedirme consejo sobre YouTube o una idea de startup, o si quieres involucrarme en lo que estás haciendo, o colaborar en videos o un proyecto, <a href="#algo-mas">te dirigiría aquí</a>.</p>
+        <p>Si esto es para una conferencia, aparición, trabajo de marca o algo similar, deberías contactar a <strong>Papaya</strong> en <a href="https://papayastudio.gt" target="_blank">papayastudio.gt</a>. Son geniales, he trabajado con ellos por años.</p>
+        <a href="#contacto" class="back-link">← Atrás</a>
+    </div>
+
+    <div id="algo-mas" class="section">
+        <p>Si intentas contactarme para saludar o decir algo amable, deberías mencionarme en <a href="https://x.com/sebasbrenner">Twitter</a>. Intento responder a todas las publicaciones posibles.</p>
+        
+        <p>Si tienes una pregunta sobre cómo hacer videos o compartir algo conmigo, también te dirigiría a Twitter. Mi bandeja de entrada es un desastre y no quiero que tu mensaje se quede sin leer.</p>
+
+        <p>Si quieres conectar personalmente, una selfie, o una llamada de un par de minutos, muy suavemente <strong>tengo que decir que no</strong>.</p>
+
+        <p>Decir que no es difícil, pero es un no inflexible. <strong>La familia es lo primero, el trabajo lo segundo</strong>, y lo que sobra es para mí (gym o correr). No queda tiempo para el "sí", aunque signifique perder oportunidades.</p>
+
+        <p>Lee a Paul Graham sobre el <a href="http://www.paulgraham.com/makersschedule.html" target="_blank">horario del creador</a> para entender por qué un café rápido destruye el proceso creativo.</p>
+
+        <p>Mi amigo Ryan Holiday escribió un ensayo brillante sobre esto: <a href="#articulo">"Cuando alguien pide un poco de tu tiempo"</a>.</p>
+        
+        <p>Gracias por entender.</p>
+        <a href="#" class="back-link">← Volver al inicio</a>
+    </div>
+
+    <div id="articulo" class="section">
+        <h2>Cuando alguien pide un poco de tu tiempo</h2>
+        <p><em>Inspirado en Ryan Holiday</em></p>
+        <p>El tiempo no es dinero. El tiempo es tu vida. Cuando alguien te pide "un minuto", te está pidiendo algo que nunca podrás recuperar. Proteger tu tiempo no es ser grosero, es ser responsable con tu propósito.</p>
+        <p>Cada vez que dices "sí" por compromiso, estás diciendo "no" a las cosas que realmente importan: tu salud, tu familia y tu arte.</p>
+        <a href="#algo-mas" class="back-link">← Volver</a>
+    </div>
+
+</body>
+</html>
